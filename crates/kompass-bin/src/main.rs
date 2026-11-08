@@ -290,7 +290,8 @@ const EXTRA_CSS: &str = r#"
   font-size: var(--text-small); color: var(--fg-default);
   animation: toast-in var(--dur-base) var(--ease-out);
 }
-.update-banner .ub-mark { width: 16px; height: 16px; display: inline-flex; }
+.update-banner .ub-mark { width: 16px; height: 16px; display: inline-flex; flex: none; }
+.update-banner .ub-mark svg { width: 100%; height: 100%; }
 .update-banner .ub-text b { color: var(--fg-strong); font-weight: var(--fw-semibold); }
 .update-banner .ub-btn {
   display: inline-flex; align-items: center; gap: var(--sp-3);
