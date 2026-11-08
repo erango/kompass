@@ -74,7 +74,7 @@ subcommand (`scripts/cargo-debug`) — one-time install so `cargo` finds it:
 Free, unsigned, macOS-first. **GitHub Releases + a Homebrew tap.**
 
 - **Trigger:** push a `v*` tag → `.github/workflows/release.yml` runs on
-  `macos-14`, builds a **universal** `.app` (`bundle.sh --universal`), packages a
+  `macos-15`, builds a **universal** `.app` (`bundle.sh --universal`), packages a
   `.dmg`, and publishes a GitHub Release with the dmg + its sha256.
   ```sh
   # bump workspace version in Cargo.toml first, then:
