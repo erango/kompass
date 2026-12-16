@@ -12,6 +12,7 @@
 
 mod config;
 
+#[cfg(target_os = "macos")]
 use dioxus::desktop::tao::platform::macos::WindowBuilderExtMacOS;
 use dioxus::desktop::tao::window::Icon;
 use dioxus::desktop::{Config, LogicalSize, WindowBuilder};
@@ -723,10 +724,15 @@ fn main() {
     let mut window = WindowBuilder::new()
         .with_title("Kompass")
         .with_always_on_top(false)
-        .with_inner_size(LogicalSize::new(1280.0, 820.0))
-        .with_titlebar_transparent(true)
-        .with_fullsize_content_view(true)
-        .with_title_hidden(true);
+        .with_inner_size(LogicalSize::new(1280.0, 820.0));
+
+    #[cfg(target_os = "macos")]
+    {
+        window = window
+            .with_titlebar_transparent(true)
+            .with_fullsize_content_view(true)
+            .with_title_hidden(true);
+    }
 
     if let Some(icon) = app_icon() {
         window = window.with_window_icon(Some(icon));
