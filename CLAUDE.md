@@ -71,7 +71,7 @@ subcommand (`scripts/cargo-debug`) — one-time install so `cargo` finds it:
 
 ## Release strategy
 
-Free, unsigned, macOS-first. **GitHub Releases + a Homebrew tap.**
+Free, macOS-first. **GitHub Releases + a Homebrew tap.**
 
 - **Trigger:** push a `v*` tag → `.github/workflows/release.yml` runs on
   `macos-15`, builds a **universal** `.app` (`bundle.sh --universal`), packages a
